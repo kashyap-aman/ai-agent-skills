@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI agents working in this repository. Humans: see [HUMANS.md](./HUMANS.md).
+Instructions for AI agents working in this repository. Humans: see [ReadMe.md](./ReadMe.md).
 
 This repo is the single home for the skills and plugins its owner uses across AI coding agents. It is mostly Markdown; there is no build step.
 
@@ -29,7 +29,7 @@ This repo is the single home for the skills and plugins its owner uses across AI
 
 1. Create or edit `skills/<category>/<name>/SKILL.md`.
 2. If it came from elsewhere, add `CREDITS.MD` with author, source URL, licence and any local changes. Copy the upstream licence, and `NOTICE` if there is one, into `LICENSES/`. Do not import a skill that has no licence allowing redistribution.
-3. For a new, renamed or removed skill, update the `skills` list in `.claude-plugin/marketplace.json` and the table in `HUMANS.md`. An unlisted skill is not installed.
+3. For a new, renamed or removed skill, update the `skills` list in `.claude-plugin/marketplace.json` and the table in `ReadMe.md`. An unlisted skill is not installed.
 4. Bump `version` in the skill's frontmatter. For a release, also bump it in `package.json` and in the plugin entry in `.claude-plugin/marketplace.json`; those two must match.
 5. Add a line to `CHANGELOG.md`.
 6. Run `claude plugin validate .`. It passes even if a listed skill path is wrong, so also check that each path exists.
