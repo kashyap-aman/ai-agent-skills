@@ -1,0 +1,13 @@
+{
+  "name": "ai-agent-skills",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Curated skills and plugins for AI coding agents.",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kashyap-aman/ai-agent-skills.git"
+  },
+  "scripts": {
+    "validate": "claude plugin validate ."
+  }
+}
