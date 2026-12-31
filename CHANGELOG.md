@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.1.1 - 2026-12-31
 
 - Add engineering skill `frontend-design` from Anthropic, with its Apache-2.0 licence.
 - Document installing with `npx skills` in the ReadMe.
