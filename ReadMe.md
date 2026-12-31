@@ -10,6 +10,7 @@ If you are an AI agent, read [AGENTS.md](./AGENTS.md) instead.
 | --- | --- | --- |
 | **Engineering** | | |
 | [domain-modeling](./skills/engineering/domain-modeling/SKILL.md) | Builds a project's glossary and records architecture decisions | Matt Pocock |
+| [frontend-design](./skills/engineering/frontend-design/SKILL.md) * | Guides distinctive visual design for new or reworked UI | Anthropic |
 | [grill-with-docs](./skills/engineering/grill-with-docs/SKILL.md) * | Interviews you about a plan and writes the docs as you go | Matt Pocock |
 | [pr](./skills/engineering/pr/SKILL.md) | Writes pull request descriptions | Matt Pocock |
 | [research](./skills/engineering/research/SKILL.md) | Researches a question from primary sources, with citations | Matt Pocock |
@@ -39,7 +40,24 @@ claude plugin marketplace update akashyap
 claude plugin update ai-agent-skills@akashyap
 ```
 
-### Other agents
+### Any agent, with `npx skills`
+
+[`skills`](https://github.com/vercel-labs/skills) is an open-source command-line tool from Vercel that installs skills from a Git repo into the skill folders of many agents at once, such as Claude Code, Codex and Cursor. It runs through `npx`, so there is nothing to install first. It needs Node.js 22.20 or later.
+
+```sh
+# See which skills it finds
+npx skills add kashyap-aman/ai-agent-skills --list
+
+# Install all of them for your user, for every agent it supports
+npx skills add kashyap-aman/ai-agent-skills --all -g
+
+# Install one skill for your user, for the agents you name
+npx skills add kashyap-aman/ai-agent-skills --skill research -a claude-code -a pi -g
+```
+
+Leave out `-g` to install into the current project instead. Leave out `-a` to pick agents from a list. With no flags at all, it asks which skills and agents you want. Run `npx skills --help` for the other commands.
+
+### Other agents, by hand
 
 Clone the repo, then link the skills you want into the folder your agent reads skills from. For example, with `~/.agents/skills`:
 

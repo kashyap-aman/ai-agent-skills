@@ -12,6 +12,7 @@
       "version": "0.1.0",
       "skills": [
         "./skills/engineering/domain-modeling",
+        "./skills/engineering/frontend-design",
         "./skills/engineering/grill-with-docs",
         "./skills/engineering/pr",
         "./skills/engineering/research",
